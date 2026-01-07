@@ -1,0 +1,8 @@
+.btn {
+  background-color: crimson;
+  color: white;
+  width: fit-content;
+  padding: 12px 25px;
+  margin: 15px;
+  border-radius: 8px;
+}

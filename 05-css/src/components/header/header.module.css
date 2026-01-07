@@ -1,0 +1,25 @@
+.head {
+  background-color: #2a8c8c;
+  width: 100%;
+  padding: 15px 30px;
+  margin-top: 20px;
+  border-radius: 4px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.head h1 {
+  color: white;
+  font-size: 28px;
+}
+
+.btn {
+  background-color: #b5c100;
+  color: white;
+  border: 2px solid white;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
